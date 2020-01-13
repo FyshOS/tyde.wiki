@@ -15,6 +15,6 @@ Fyne desktop provides a screens provider that is accessible to the UI.  The wm s
 * The WM can then use it's map of window ids and screens to keep the layout accurate and avoid traverses to check for matches by knowing which ids are roots.
 
 So the responsibilities of each package are:
-Screens Provider - Share information about screens with UI and WM
-UI - Create fyne windows for each screen according to size and scale
-WM - Layout root fyne windows according to position and size
+* Screens Provider - Share information about screens with UI and WM
+* UI - Create fyne windows for each screen according to size and scale
+* WM - Layout root fyne windows according to position and size
