@@ -40,7 +40,7 @@ You can also run it in an embedded X window for testing using:
 It should look like this:
 
 <p align="center" markdown="1">
-  <img src="../desktop-dark-current.png" alt="Fyne Desktop - Dark" />
+  <img src="https://github.com/fyne-io/desktop/desktop-dark-current.png" alt="Fyne Desktop - Dark" />
 </p>
 
 (The default wallpaper is under Creative Commons by dave souza found on
